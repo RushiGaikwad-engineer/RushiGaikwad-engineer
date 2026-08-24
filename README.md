@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Rushi Gaikwad 👋
 
-<!--
-**RushiGaikwad-engineer/RushiGaikwad-engineer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Who I Am**
+I am an M.Sc. Mechatronics Engineering student passionate about connecting physical machinery with digital tools to drive Industry 4.0 and Smart Manufacturing.
 
-Here are some ideas to get you started:
+**What I'm Currently Working On**
+* 🤖 **AI-Driven Digital Twins:** Building real-time simulations using NVIDIA Omniverse, Siemens PLCs, and TIA Portal.
+* ⚡ **Smart Automation:** Integrating machine learning and secure network protocols to optimize manufacturing systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tools & Technologies**
+* **Automation & Control:** Siemens PLCs, TIA Portal
+* **Digital Twins & Simulation:** NVIDIA Omniverse, Unity 3d
+* **Design:** AutoCAD, Blender
+* **Core Domains:** Machine Learning, Mechatronic Systems, Industry 4.0
+
+**How to Reach Me**
+* **LinkedIn:** [linkedin.com/in/rushigaikwadofficial](https://www.linkedin.com/in/rushigaikwadofficial/)
