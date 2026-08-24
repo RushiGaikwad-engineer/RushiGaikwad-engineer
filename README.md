@@ -10,8 +10,5 @@ I am an M.Sc. Mechatronics Engineering student passionate about connecting physi
 **Tools & Technologies**
 * **Automation & Control:** Siemens PLCs, TIA Portal
 * **Digital Twins & Simulation:** NVIDIA Omniverse, Unity 3d
-* **Design:** AutoCAD, Blender
+* **Design:** AutoCAD, Blender, VR
 * **Core Domains:** Machine Learning, Mechatronic Systems, Industry 4.0
-
-**How to Reach Me**
-* **LinkedIn:** [linkedin.com/in/rushigaikwadofficial](https://www.linkedin.com/in/rushigaikwadofficial/)
